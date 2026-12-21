@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/sunset-sentinel-api/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/sunset-sentinel-api/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/sunset-sentinel-api?display_name=tag)](https://github.com/KanadeK/sunset-sentinel-api/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 Third-party APIs rarely disappear without warning, but their warnings are scattered across
 headers, OpenAPI files, migration notes, and consumer inventories. Sunset Sentinel API turns
@@ -530,4 +530,4 @@ CPython 3.12 only for v0.1.0.
 
 ## License
 
-[MIT](LICENSE) © KanadeK.
+[MITNC-1.0](LICENSE) © KanadeK.

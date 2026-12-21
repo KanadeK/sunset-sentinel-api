@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/sunset-sentinel-api/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/sunset-sentinel-api/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/sunset-sentinel-api?display_name=tag)](https://github.com/KanadeK/sunset-sentinel-api/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 第三方 API 通常不会毫无征兆地消失，但它的预警可能散落在响应头、OpenAPI 文件、迁移公告和
 调用方清单中。Sunset Sentinel API 将这些信号汇总成一个有优先级、可执行的迁移队列。
@@ -494,4 +494,4 @@ v0.1.0 仅支持 CPython 3.12。
 
 ## 许可证
 
-[MIT](LICENSE) © KanadeK。
+[MITNC-1.0](LICENSE) © KanadeK。

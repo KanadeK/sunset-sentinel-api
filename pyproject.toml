@@ -8,14 +8,13 @@ version = "0.1.0"
 description = "Monitor third-party API deprecation signals and turn them into migration-ready impact reports."
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
-license = "MIT"
+license = { file = "LICENSE" }
 authors = [{ name = "KanadeK" }]
 keywords = ["api", "deprecation", "sunset", "monitoring", "openapi"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
   "Framework :: FastAPI",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3.12",
   "Topic :: Internet :: WWW/HTTP",
